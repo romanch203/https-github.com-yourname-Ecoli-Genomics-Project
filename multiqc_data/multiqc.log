@@ -1,0 +1,22 @@
+[2026-03-21 13:26:58,504] multiqc                                            [DEBUG  ]  This is MultiQC v1.18
+[2026-03-21 13:26:58,505] multiqc                                            [DEBUG  ]  Command used: /usr/bin/multiqc .
+[2026-03-21 13:27:00,573] multiqc                                            [WARNING]  MultiQC Version v1.33 now available!
+[2026-03-21 13:27:00,574] multiqc                                            [DEBUG  ]  Working dir : /home/bioinformatician/bioinformatics_project
+[2026-03-21 13:27:00,574] multiqc                                            [DEBUG  ]  Template    : default
+[2026-03-21 13:27:00,574] multiqc                                            [DEBUG  ]  Running Python 3.12.3 (main, Mar  3 2026, 12:15:18) [GCC 13.3.0]
+[2026-03-21 13:27:00,574] multiqc                                            [DEBUG  ]  Analysing modules: custom_content, ccs, ngsderive, purple, conpair, lima, peddy, somalier, methylQA, mosdepth, phantompeakqualtools, qualimap, preseq, hifiasm, quast, qorts, rna_seqc, rockhopper, rsem, rseqc, busco, bustools, goleft_indexcov, gffcompare, disambiguate, supernova, deeptools, sargasso, verifybamid, mirtrace, happy, mirtop, sambamba, gopeaks, homer, hops, macs2, theta2, snpeff, gatk, htseq, bcftools, featureCounts, fgbio, dragen, dragen_fastqc, dedup, pbmarkdup, damageprofiler, mapdamage, biobambam2, jcvi, mtnucratio, picard, vep, bakta, prokka, qc3C, nanostat, samblaster, samtools, sexdeterrmine, seqera_cli, eigenstratdatabasetools, bamtools, jellyfish, vcftools, longranger, stacks, varscan2, snippy, umitools, truvari, bbmap, bismark, biscuit, diamond, hicexplorer, hicup, hicpro, salmon, kallisto, slamdunk, star, hisat2, tophat, bowtie2, bowtie1, cellranger, snpsplit, odgi, pangolin, nextclade, freyja, humid, kat, leehom, librarian, adapterRemoval, bbduk, clipandmerge, cutadapt, flexbar, sourmash, kaiju, bracken, kraken, malt, motus, trimmomatic, sickle, skewer, sortmerna, biobloomtools, fastq_screen, afterqc, fastp, fastqc, filtlong, prinseqplusplus, pychopper, porechop, pycoqc, minionqc, anglerfish, multivcfanalyzer, clusterflow, checkqc, bcl2fastq, bclconvert, interop, ivar, flash, seqyclean, optitype, whatshap, xenome, xengsort
+[2026-03-21 13:27:00,575] multiqc                                            [DEBUG  ]  Using temporary directory for creating report: /tmp/tmplodsywsc
+[2026-03-21 13:27:00,576] multiqc                                            [INFO   ]  Search path : /home/bioinformatician/bioinformatics_project
+[2026-03-21 13:27:00,670] multiqc                                            [DEBUG  ]  Summary of files that were skipped by the search: [skipped_file_contents_search_errors: 540] // [skipped_module_specific_max_filesize: 92] // [skipped_no_match: 13] // [skipped_ignore_pattern: 5]
+[2026-03-21 13:27:04,194] multiqc.plots.bargraph                             [DEBUG  ]  Using matplotlib version 3.6.3
+[2026-03-21 13:27:04,195] multiqc.plots.linegraph                            [DEBUG  ]  Using matplotlib version 3.6.3
+[2026-03-21 13:27:04,195] multiqc                                            [DEBUG  ]  No samples found: custom_content
+[2026-03-21 13:27:04,197] multiqc.modules.featureCounts.feature_counts       [INFO   ]  Found 1 reports
+[2026-03-21 13:27:04,198] multiqc.utils.software_versions                    [DEBUG  ]  Reading software versions from config.software_versions
+[2026-03-21 13:27:04,199] multiqc                                            [DEBUG  ]  Compressing plot data
+[2026-03-21 13:27:04,200] multiqc                                            [INFO   ]  Report      : multiqc_report.html
+[2026-03-21 13:27:04,201] multiqc                                            [INFO   ]  Data        : multiqc_data
+[2026-03-21 13:27:04,201] multiqc                                            [DEBUG  ]  Moving data file from '/tmp/tmplodsywsc/multiqc_data' to '/home/bioinformatician/bioinformatics_project/multiqc_data'
+[2026-03-21 13:27:04,203] multiqc                                            [DEBUG  ]  Full report path: /home/bioinformatician/bioinformatics_project/multiqc_report.html
+[2026-03-21 13:27:04,255] multiqc                                            [ERROR  ]  Could not include file 'assets/js/packages/jszip.min.js': [Errno 2] No such file or directory: '/tmp/tmplodsywsc/assets/js/packages/jszip.min.js'
+[2026-03-21 13:27:04,328] multiqc                                            [INFO   ]  MultiQC complete

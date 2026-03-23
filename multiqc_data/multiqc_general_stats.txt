@@ -1,0 +1,2 @@
+Sample	featureCounts_mqc-generalstats-featurecounts-percent_assigned	featureCounts_mqc-generalstats-featurecounts-Assigned
+sorted_aligned_reads	1.7945466074825618	849

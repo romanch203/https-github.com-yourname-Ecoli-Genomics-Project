@@ -1,0 +1,24 @@
+# Large sequencing and alignment artifacts
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.sam
+*.bt2
+*.bt2l
+
+# Images and report artifacts (optional to version)
+*.html
+
+# R session and cache artifacts
+.Rhistory
+.RData
+.Rproj.user/
+*_cache/
+*_files/
+
+# System/editor clutter
+.DS_Store
+Thumbs.db

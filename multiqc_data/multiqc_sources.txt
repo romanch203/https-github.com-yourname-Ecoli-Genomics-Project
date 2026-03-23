@@ -1,0 +1,2 @@
+Module	Section	Sample Name	Source
+featureCounts	all_sections	sorted_aligned_reads	/home/bioinformatician/bioinformatics_project/results/gene_counts.txt.summary
