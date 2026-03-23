@@ -9,8 +9,8 @@
 *.bt2
 *.bt2l
 
-# Images and report artifacts (optional to version)
-*.html
+# Generated report artifacts
+multiqc_report.html
 
 # R session and cache artifacts
 .Rhistory

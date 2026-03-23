@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E. coli RNA-seq Project</title>
+  <meta name="description" content="Scientific project webpage for transgenic E. coli RNA-seq differential expression analysis.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="hero reveal">
+    <p class="tag">Scientific Portfolio</p>
+    <h1>Transgenic E. coli RNA-seq Analysis</h1>
+    <p class="subtitle">A reproducible differential expression study with publication-oriented documentation, quality caveats, and transparent methods.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="final_report.Rmd">Open Manuscript Source</a>
+      <a class="btn" href="README.md">Open README</a>
+      <a class="btn" href="SUBMISSION_PLAN.md">Open Submission Plan</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="kpis section reveal">
+      <article class="kpi-card stagger">
+        <h2>1,000</h2>
+        <p>Total genes tested</p>
+      </article>
+      <article class="kpi-card stagger">
+        <h2>81</h2>
+        <p>Significant genes ($|log_2FC| > 1$, padj &lt; 0.05)</p>
+      </article>
+      <article class="kpi-card stagger">
+        <h2>47</h2>
+        <p>Significant upregulated</p>
+      </article>
+      <article class="kpi-card stagger">
+        <h2>34</h2>
+        <p>Significant downregulated</p>
+      </article>
+      <article class="kpi-card warn stagger">
+        <h2>1.7945%</h2>
+        <p>featureCounts percent assigned</p>
+      </article>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-head">
+        <h2>Project Overview</h2>
+        <p>This page summarizes the current state of the analysis package prepared for hybrid publication (bioRxiv + JEI).</p>
+      </div>
+      <div class="columns two">
+        <article class="panel stagger">
+          <h3>Scientific Goal</h3>
+          <p>Identify transcriptomic differences between transgenic and wild-type <em>E. coli</em> and prioritize genes for downstream biological interpretation and validation.</p>
+        </article>
+        <article class="panel stagger">
+          <h3>Pipeline Snapshot</h3>
+          <ol>
+            <li>Read generation and quality handling</li>
+            <li>Alignment to reference genome</li>
+            <li>Gene-level counting with featureCounts</li>
+            <li>Differential expression analysis</li>
+            <li>QC aggregation with MultiQC</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-head">
+        <h2>Top Differentially Expressed Genes</h2>
+        <p>Loaded from <a href="results/Differential_Expression_Results_mapped_provisional.csv">mapped provisional results</a>.</p>
+      </div>
+      <div class="table-wrap panel stagger">
+        <table id="topGenesTable">
+          <thead>
+            <tr>
+              <th>Synthetic ID</th>
+              <th>Geneid</th>
+              <th>log2FC</th>
+              <th>padj</th>
+              <th>Chr</th>
+              <th>Start</th>
+              <th>End</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td colspan="7">Loading top genes...</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Mapping caveat: gene mapping is currently provisional and based on row-order alignment. Confirm against original DESeq2 inputs before final publication claims.</p>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-head">
+        <h2>Volcano Plot</h2>
+        <p>Current global effect-size and significance pattern.</p>
+      </div>
+      <figure class="panel stagger image-panel">
+        <img src="Volcano_Plot.png" alt="Volcano plot of differential expression">
+      </figure>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-head">
+        <h2>Reproducibility and Files</h2>
+      </div>
+      <div class="columns three">
+        <article class="panel stagger">
+          <h3>Core Manuscript</h3>
+          <ul>
+            <li><a href="final_report.Rmd">final_report.Rmd</a></li>
+            <li><a href="Differential_Expression_Results.csv">Differential_Expression_Results.csv</a></li>
+            <li><a href="results/gene_counts.txt">results/gene_counts.txt</a></li>
+          </ul>
+        </article>
+        <article class="panel stagger">
+          <h3>Methods and Plans</h3>
+          <ul>
+            <li><a href="METHODS_COMMANDS.md">METHODS_COMMANDS.md</a></li>
+            <li><a href="SUBMISSION_PLAN.md">SUBMISSION_PLAN.md</a></li>
+            <li><a href="HYBRID_SUBMISSION_CHECKLIST.md">HYBRID_SUBMISSION_CHECKLIST.md</a></li>
+          </ul>
+        </article>
+        <article class="panel stagger">
+          <h3>QC Outputs</h3>
+          <ul>
+            <li><a href="multiqc_data/multiqc_general_stats.txt">multiqc_general_stats.txt</a></li>
+            <li><a href="multiqc_data/multiqc_featureCounts.txt">multiqc_featureCounts.txt</a></li>
+            <li><a href="results/gene_counts.txt.summary">gene_counts.txt.summary</a></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-head">
+        <h2>Publication Status</h2>
+      </div>
+      <article class="panel stagger">
+        <p>Repository: <a href="https://github.com/yourname/Ecoli-Genomics-Project">https://github.com/yourname/Ecoli-Genomics-Project</a></p>
+        <p>Planned route: Hybrid workflow (bioRxiv preprint first, then JEI submission after revision).</p>
+        <p class="note">Before submission: finalize data/code availability accessions, complete exact command log, and confirm provisional mapping.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer reveal">
+    <p>Built for scientific transparency and reproducibility.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
